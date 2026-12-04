@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,476 +9,234 @@
 
 <title>Astrological Reference Posters – Everything is Connected</title>
 
-
 <style>
 
-
 @font-face {
-
-font-family:'Outfit';
-
-src:url('assets/fonts/Outfit-VariableFont_wght.ttf') format('truetype');
-
-font-weight:100 900;
-
-font-display:swap;
-
+    font-family:'Outfit';
+    src:url('assets/fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+    font-weight:100 900;
+    font-display:swap;
 }
-
-
 
 /* BODY */
 
 body {
-
-margin:0;
-
-padding-left:30px;
-
-font-family:'Outfit',Arial,sans-serif;
-
-background:#12100f;
-
-color:#f8f6f3;
-
-overflow-x:hidden;
-
+    margin:0;
+    padding-left:30px;
+    font-family:'Outfit',Arial,sans-serif;
+    background:#12100f;
+    color:#f8f6f3;
+    overflow-x:hidden;
 }
-
-
-
-
 
 /* BACKGROUND */
 
 #bg-slideshow {
-
-position:fixed;
-
-top:0;
-
-left:0;
-
-width:100%;
-
-height:100vh;
-
-z-index:-1;
-
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    z-index:-1;
 }
-
-
 
 .bg {
-
-position:absolute;
-
-width:100%;
-
-height:100%;
-
-background-size:cover;
-
-background-position:center;
-
-opacity:0;
-
-transition:opacity 60s ease-in-out;
-
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-size:cover;
+    background-position:center;
+    opacity:0;
+    transition:opacity 60s ease-in-out;
 }
-
-
 
 .bg::after {
-
-content:"";
-
-position:absolute;
-
-inset:0;
-
-background:rgba(0,0,0,.72);
-
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.72);
 }
-
-
 
 .bg.active {
-
-opacity:1;
-
+    opacity:1;
 }
-
-
-
-
 
 /* MENU */
 
-
 .menu-container {
-
-position:fixed;
-
-top:20px;
-
-left:20px;
-
-z-index:1000;
-
+    position:fixed;
+    top:20px;
+    left:20px;
+    z-index:1000;
 }
-
 
 .menu-btn {
-
-font-size:2rem;
-
-background:none;
-
-border:none;
-
-color:white;
-
-cursor:pointer;
-
+    font-size:2rem;
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
 }
-
-
 
 .dropdown {
-
-display:none;
-
-background:#222;
-
-border-radius:8px;
-
-overflow:hidden;
-
+    display:none;
+    background:#222;
+    border-radius:8px;
+    overflow:hidden;
 }
-
-
 
 .dropdown a {
-
-display:block;
-
-padding:12px 20px;
-
-color:white;
-
-text-decoration:none;
-
+    display:block;
+    padding:12px 20px;
+    color:white;
+    text-decoration:none;
 }
-
-
 
 .menu-container:hover .dropdown {
-
-display:block;
-
+    display:block;
 }
-
-
-
-
-
 
 /* HERO */
 
-
 .hero {
-
-padding:140px 20px 50px;
-
-max-width:900px;
-
+    padding:140px 20px 50px;
+    max-width:900px;
 }
-
-
 
 .hero h1 {
-
-font-size:2.6rem;
-
-font-weight:300;
-
-color:#ddd7c9;
-
+    font-size:2.6rem;
+    font-weight:300;
+    color:#ddd7c9;
 }
-
-
 
 .content-paragraph {
-
-max-width:700px;
-
-line-height:1.7;
-
+    max-width:700px;
+    line-height:1.7;
 }
-
-
-
-
-
-
 
 /* POSTER GALLERY */
 
-
 .poster-section {
-
-padding:30px 20px 30px;
-
-max-width:1400px;
-
+    padding:30px 20px 30px;
+    max-width:1400px;
 }
-
-
 
 .poster-grid {
-
-display:grid;
-
-grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
-
-gap:45px;
-
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(400px,1fr));
+    gap:45px;
 }
-
-
-
 
 .poster-card {
-
-cursor:pointer;
-
-transition:.3s ease;
-
+    cursor:pointer;
+    transition:.3s ease;
 }
-
-
 
 .poster-card:hover {
-
-transform:translateY(-10px);
-
+    transform:translateY(-10px);
 }
-
-
-
 
 .poster-thumb {
-
-width:400px;
-
-height:565px;
-
-object-fit:cover;
-
-border-radius:12px;
-
-display:block;
-
-box-shadow:
-
-0 20px 45px rgba(0,0,0,.65);
-
+    width:400px;
+    height:565px;
+    object-fit:cover;
+    border-radius:12px;
+    display:block;
+    box-shadow:0 20px 45px rgba(0,0,0,.65);
 }
-
-
-
 
 .poster-card h3 {
-
-margin-top:18px;
-
-margin-bottom:8px;
-
-font-size:1.4rem;
-
-font-weight:400;
-
-color:#ddd7c9;
-
+    margin-top:18px;
+    margin-bottom:8px;
+    font-size:1.4rem;
+    font-weight:400;
+    color:#ddd7c9;
 }
-
-
 
 .poster-card p {
-
-max-width:400px;
-
-line-height:1.5;
-
-color:#c9c5bd;
-
+    max-width:400px;
+    line-height:1.5;
+    color:#c9c5bd;
 }
 
+/* SHOPIFY */
 
-
-
-
-
-/* PAYPAL */
-
-
-.paypal-area {
-
-text-align:center;
-
-margin:50px 0 120px;
-
+.shopify-area {
+    text-align:center;
+    margin:50px 0 120px;
 }
 
-
-
-.paypal-button {
-
-background:#ffc439;
-
-color:#111;
-
-padding:16px 45px;
-
-border-radius:40px;
-
-font-size:1.15rem;
-
-font-weight:600;
-
-text-decoration:none;
-
-display:inline-block;
-
-transition:.2s;
-
+.shopify-button {
+    background:#ffc439;
+    color:#111;
+    padding:16px 45px;
+    border-radius:40px;
+    font-size:1.15rem;
+    font-weight:600;
+    text-decoration:none;
+    display:inline-block;
+    transition:.2s;
 }
 
-
-
-.paypal-button:hover {
-
-transform:scale(1.05);
-
+.shopify-button:hover {
+    transform:scale(1.05);
 }
-
-
-
-
-
-
 
 /* LIGHTBOX */
 
-
 .lightbox {
-
-display:none;
-
-position:fixed;
-
-inset:0;
-
-background:rgba(0,0,0,.96);
-
-z-index:3000;
-
-align-items:center;
-
-justify-content:center;
-
-overflow:hidden;
-
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.96);
+    z-index:3000;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
 }
-
-
-
 
 .lightbox.active {
-
-display:flex;
-
+    display:flex;
 }
-
-
-
 
 .lightbox-image {
-
-max-height:92vh;
-
-max-width:92vw;
-
-cursor:grab;
-
-user-select:none;
-
-transition:.15s;
-
+    max-height:92vh;
+    max-width:92vw;
+    cursor:grab;
+    user-select:none;
+    transition:.15s;
 }
-
-
 
 .lightbox-image:active {
-
-cursor:grabbing;
-
+    cursor:grabbing;
 }
-
-
 
 .close-lightbox {
-
-position:absolute;
-
-top:20px;
-
-right:35px;
-
-font-size:3rem;
-
-color:white;
-
-cursor:pointer;
-
+    position:absolute;
+    top:20px;
+    right:35px;
+    font-size:3rem;
+    color:white;
+    cursor:pointer;
 }
-
-
-
-
 
 /* MOBILE */
 
-
 @media(max-width:900px){
 
+    body {
+        padding-left:20px;
+        padding-right:20px;
+    }
 
-body {
+    .poster-grid {
+        grid-template-columns:1fr;
+    }
 
-padding-left:20px;
-
-padding-right:20px;
-
-}
-
-
-.poster-grid {
-
-grid-template-columns:1fr;
-
-}
-
-
-
-.poster-thumb {
-
-width:100%;
-
-height:auto;
-
-}
-
+    .poster-thumb {
+        width:100%;
+        height:auto;
+    }
 
 }
 
@@ -485,606 +244,392 @@ height:auto;
 
 </head>
 
-
-
-
 <body>
-
-
 
 <!-- BACKGROUND -->
 
-
 <div id="bg-slideshow">
-
-<div class="bg bg1"></div>
-
-<div class="bg bg2"></div>
-
+    <div class="bg bg1"></div>
+    <div class="bg bg2"></div>
 </div>
-
-
-
-
-
-
 
 <!-- MENU -->
 
-
 <div class="menu-container">
 
+    <button class="menu-btn">☰</button>
 
-<button class="menu-btn">☰</button>
+    <div class="dropdown">
 
+        <a href="about.html">About</a>
+        <a href="readings.html">Astrology Readings</a>
+        <a href="journal.html">Journal</a>
+        <a href="events.html">Classes/Events</a>
+        <a href="contact.html">Contact</a>
+        <a href="index.html">Home</a>
 
-<div class="dropdown">
-
-
-<a href="about.html">About</a>
-
-<a href="readings.html">Astrology Readings</a>
-
-<a href="journal.html">Journal</a>
-
-<a href="events.html">Classes/Events</a>
-
-<a href="contact.html">Contact</a>
-
-<a href="index.html">Home</a>
-
+    </div>
 
 </div>
-
-</div>
-
-
-
-
-
-
 
 <!-- HERO -->
 
-
 <div class="hero">
 
+    <h1>
+        Astrological Reference Posters
+        <br>(84 x 59.4 cm = DIN A1)
+    </h1>
 
-<h1>
+    <p class="content-paragraph">
 
-Astrological Reference Posters <br>(84 x 59.4 cm = DIN A1)
+        <br><br>
 
-</h1>
+        Most of us are lost in the woods. The woods of life that is. Until one day Universe/Source/God comes knocking on our door. Are we ready for the things that life wants us to take on?
 
+        <br><br>
 
-<p class="content-paragraph">
+        Through the magic of astrology, we seek to understand our greater role in living this life. We need a map and astrology is the map of our destiny, and how to take the wheel before autopilots take us to uncertain destinies. This A1 sized poster (60 x 84 cm) is a rundown of all the different aspects of astrology, a short hand summary of all these parameters in reading a chart.
 
+        <br><br>
 
-<br><br>
+        Printout your birthchart using a website like astro.com or astro-seek.com and generate your birth chart. Then use this poster to reveal the various aspects of your personality, looking at the glyphs, icons, houses, etc.
 
-
-Most of us are lost in the woods. The woods of life that is. Until one day Universe/Source/God comes knocking on our door. Are we ready for the things that life wants us to take on? <br><br>
- Through the magic of astrology, we seek to understand our greater role in living this life. We need a map and astrology is the map of our destiny, and how to take the wheel before autopilots take us to uncertain destinies. This A1 sized poster (60 x 84 cm) is a rundown of all the different aspects of astrology, a short hand summary of all these parameters in reading a chart.<br><br> Printout your birthchart using a website like astro.com or astro-seek.com and generate your birth chart. Then use this poster to reveal the various aspects of your personality, looking at the glyphs, icons, houses, etc.
-
-</p>
-
+    </p>
 
 </div>
-
-
-
-
-
-
-
 
 <!-- POSTERS -->
 
-
 <div class="poster-section">
-
 
 <div class="poster-grid">
 
-
-
-
-
+<!-- ENGLISH -->
 
 <div class="poster-card" onclick="openPoster(this)">
 
-<img 
-src="assets/images/poster/poster_en.jpg"
-data-large="assets/images/poster/poster_en_large.jpg"
-class="poster-thumb">
+    <img
+        src="assets/images/poster/poster_en.jpg"
+        data-large="assets/images/poster/poster_en_large.jpg"
+        class="poster-thumb">
 
+    <h3>English</h3>
 
-<h3>English</h3>
+    <p>
+        DIN A1 (84 cm x 59.4 cm), 300g cardstock
 
+        <br><br>
 
-<p>
-DIN A1 (84 cm x 59.4 cm), 300g cardstock<br>
-<br>Use your Astro Poster as a visual reference to explore the energies and patterns in your birth chart. Locate your planets, signs, and houses to see how they interact and reflect different areas of your life — from personality and emotions to relationships and personal growth. Keep it nearby as a guide for reflection, journaling, meditation, or simply deepening your understanding of astrology.
-<br><br>
- 39 euros + shipping
+        Use your Astro Poster as a visual reference to explore the energies and patterns in your birth chart. Locate your planets, signs, and houses to see how they interact and reflect different areas of your life — from personality and emotions to relationships and personal growth. Keep it nearby as a guide for reflection, journaling, meditation, or simply deepening your understanding of astrology.
 
-</p>
+        <br><br>
 
+        39 euros + shipping
+
+    </p>
 
 </div>
 
-
-
-
-
-
+<!-- GERMAN -->
 
 <div class="poster-card" onclick="openPoster(this)">
 
-<img 
-src="assets/images/poster/poster_de.jpg"
-data-large="assets/images/poster/poster_de_large.jpg"
-class="poster-thumb">
+    <img
+        src="assets/images/poster/poster_de.jpg"
+        data-large="assets/images/poster/poster_de_large.jpg"
+        class="poster-thumb">
 
+    <h3>Deutsch</h3>
 
-<h3>Deutsch</h3>
+    <p>
 
+        DIN A1 (84 cm x 59.4 cm), 300g Karton
 
-<p>
+        <br><br>
 
-DIN A1 (84 cm x 59.4 cm), 300g Karton<br>
-<br>Nutzen Sie Ihr Astro-Poster als visuelle Orientierungshilfe, um die Energien und Muster in Ihrem Geburtshoroskop zu erkunden. Finden Sie Ihre Planeten, Zeichen und Häuser, um zu erkennen, wie diese miteinander interagieren und verschiedene Bereiche Ihres Lebens widerspiegeln – von Ihrer Persönlichkeit und Ihren Emotionen bis hin zu Beziehungen und persönlicher Entwicklung. Halten Sie es griffbereit als Leitfaden für Reflexion, Tagebuchschreiben, Meditation oder einfach dazu, Ihr Verständnis der Astrologie zu vertiefen.
-<br><br> 39 euro + versand
+        Nutzen Sie Ihr Astro-Poster als visuelle Orientierungshilfe, um die Energien und Muster in Ihrem Geburtshoroskop zu erkunden. Finden Sie Ihre Planeten, Zeichen und Häuser, um zu erkennen, wie diese miteinander interagieren und verschiedene Bereiche Ihres Lebens widerspiegeln – von Ihrer Persönlichkeit und Ihren Emotionen bis hin zu Beziehungen und persönlicher Entwicklung. Halten Sie es griffbereit als Leitfaden für Reflexion, Tagebuchschreiben, Meditation oder einfach dazu, Ihr Verständnis der Astrologie zu vertiefen.
 
-</p>
+        <br><br>
 
+        39 euro + versand
+
+    </p>
 
 </div>
 
-
-
-
-
-
-
+<!-- SPANISH -->
 
 <div class="poster-card" onclick="openPoster(this)">
 
-<img 
-src="assets/images/poster/poster_sp.jpg"
-data-large="assets/images/poster/poster_sp_large.jpg"
-class="poster-thumb">
+    <img
+        src="assets/images/poster/poster_sp.jpg"
+        data-large="assets/images/poster/poster_sp_large.jpg"
+        class="poster-thumb">
 
+    <h3>Español</h3>
 
-<h3>Español</h3>
+    <p>
 
+        DIN A1 (84 cm x 59.4 cm), 300g cartulina
 
-<p>
-DIN A1 (84 cm x 59.4 cm), 300g cartulina<br>
-<br>Utiliza tu póster astrológico como referencia visual para explorar las energías y los patrones de tu carta natal. Localiza tus planetas, signos y casas para ver cómo interactúan y reflejan diferentes ámbitos de tu vida, desde la personalidad y las emociones hasta las relaciones y el crecimiento personal. Tenlo a mano como guía para la reflexión, para escribir en tu diario, para meditar o, simplemente, para profundizar en tu comprensión de la astrología.<br><br>
- 39 euros + envío
+        <br><br>
 
+        Utiliza tu póster astrológico como referencia visual para explorar las energías y los patrones de tu carta natal. Localiza tus planetas, signos y casas para ver cómo interactúan y reflejan diferentes ámbitos de tu vida, desde la personalidad y las emociones hasta las relaciones y el crecimiento personal. Tenlo a mano como guía para la reflexión, para escribir en tu diario, para meditar o, simplemente, para profundizar en tu comprensión de la astrología.
 
-</p>
+        <br><br>
 
+        39 euros + envío
+
+    </p>
 
 </div>
 
-
-
-
-
-
+<!-- FRENCH -->
 
 <div class="poster-card" onclick="openPoster(this)">
 
-<img 
-src="assets/images/poster/poster_fr.jpg"
-data-large="assets/images/poster/poster_fr_large.jpg"
-class="poster-thumb">
+    <img
+        src="assets/images/poster/poster_fr.jpg"
+        data-large="assets/images/poster/poster_fr_large.jpg"
+        class="poster-thumb">
 
+    <h3>Francais</h3>
 
-<h3>Francais</h3>
+    <p>
 
+        DIN A1 (84 cm x 59.4 cm), 300g papier cartonné
 
-<p>
-DIN A1 (84 cm x 59.4 cm), 300g papier cartonné<br>
-<br>Utilisez votre affiche Astro comme référence visuelle pour explorer les énergies et les schémas de votre thème astral. Repérez vos planètes, vos signes et vos maisons pour voir comment ils interagissent et reflètent différents domaines de votre vie — de la personnalité et des émotions aux relations et à l'épanouissement personnel. Gardez-la à portée de main pour vous guider dans vos réflexions, votre journal intime, votre méditation ou simplement pour approfondir votre compréhension de l'astrologie.
-<br><br>
- 39 euro + livraison
+        <br><br>
 
-</p>
+        Utilisez votre affiche Astro comme référence visuelle pour explorer les énergies et les schémas de votre thème astral. Repérez vos planètes, vos signes et vos maisons pour voir comment ils interagissent et reflètent différents domaines de votre vie — de la personnalité et des émotions aux relations et à l'épanouissement personnel. Gardez-la à portée de main pour vous guider dans vos réflexions, votre journal intime, votre méditation ou simplement pour approfondir votre compréhension de l'astrologie.
 
+        <br><br>
+
+        39 euro + livraison
+
+    </p>
 
 </div>
 
-
-
-
-
-
+<!-- ITALIAN -->
 
 <div class="poster-card" onclick="openPoster(this)">
 
-<img 
-src="assets/images/poster/poster_it.jpg"
-data-large="assets/images/poster/poster_it_large.jpg"
-class="poster-thumb">
+    <img
+        src="assets/images/poster/poster_it.jpg"
+        data-large="assets/images/poster/poster_it_large.jpg"
+        class="poster-thumb">
 
+    <h3>Italia</h3>
 
-<h3>Italia</h3>
+    <p>
 
+        DIN A1 (84 cm x 59.4 cm), 300g cartoncino
 
-<p>
+        <br><br>
 
-DIN A1 (84 cm x 59.4 cm), 300g cartoncino<br>
-<br>Usa il tuo Astro Poster come riferimento visivo per esplorare le energie e gli schemi presenti nel tuo tema natale. Individua i tuoi pianeti, i segni e le case per capire come interagiscono e riflettono i diversi ambiti della tua vita — dalla personalità alle emozioni, dalle relazioni alla crescita personale. Tienilo a portata di mano come guida per la riflessione, per scrivere il tuo diario, per meditare o semplicemente per approfondire la tua comprensione dell’astrologia.
-<br><br>
- 39 euro + spedizione
+        Usa il tuo Astro Poster come riferimento visivo per esplorare le energie e gli schemi presenti nel tuo tema natale. Individua i tuoi pianeti, i segni e le case per capire come interagiscono e riflettono i diversi ambiti della tua vita — dalla personalità alle emozioni, dalle relazioni alla crescita personale. Tienilo a portata di mano come guida per la riflessione, per scrivere il tuo diario, per meditare o semplicemente per approfondire la tua comprensione dell’astrologia.
 
+        <br><br>
 
+        39 euro + spedizione
 
-</p>
-
-
-</div>
-
-
-
-
+    </p>
 
 </div>
 
 </div>
 
+</div>
 
+<!-- SHIPPING -->
 
 SHIPPING<br><br>
- Germany: add 8 euros<br>
- EU: 12 euros<br>
- UK: 15 Euros<br>
- International: Ask me!<br>
- USA: Don't ask.<br>
- <br><br>
- Questions? <a href="mailto:info@everythingisconnected.life?subject=Astrology Poster Order" style="color: white;">
+
+Germany: add 8 euros<br>
+EU: 12 euros<br>
+UK: 15 Euros<br>
+International: Ask me!<br>
+USA: Don't ask.<br>
+
+<br><br>
+
+Questions?
+
+<a href="mailto:info@everythingisconnected.life?subject=Astrology Poster Order" style="color:white;">
     MAIL ME HERE.
-</a><br><br>
- When im getting rich, this will end up on Shopify. Until then.<br><br>
-
-
-
-<!-- PAYPAL -->
-
-
-<div class="paypal-area">
-
-
-<a
-
-class="paypal-button"
-
-href="https://www.paypal.me/PatrickBlasa"
-
-target="_blank">
-
-
-Buy with PayPal. Indicate your name and address in the description... 
-
-
 </a>
 
+<br><br>
+
+<!-- SHOPIFY -->
+
+<div class="shopify-area">
+
+    <p>
+        Orders and checkout are now handled through our Shopify store.
+    </p>
+
+    <a
+        class="shopify-button"
+        href="https://tha-elegant-universe.myshopify.com"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        Shop now – Order your poster
+
+    </a>
 
 </div>
-
-
-
-
-
-
-
-
 
 <!-- LIGHTBOX -->
 
-
 <div class="lightbox" id="lightbox">
 
+    <div class="close-lightbox" onclick="closePoster()">
+        ×
+    </div>
 
-<div class="close-lightbox" onclick="closePoster()">
-
-×
-
-</div>
-
-
-<img 
-
-id="lightbox-image"
-
-class="lightbox-image">
-
+    <img
+        id="lightbox-image"
+        class="lightbox-image">
 
 </div>
-
-
-
-
-
-
-
-
 
 <script>
 
-
-
-
-
 /* BACKGROUND */
 
-
 const images=[
-
-"assets/images/poster/background1.jpg",
-
-"assets/images/poster/background2.jpg",
-
-"assets/images/poster/background3.jpg",
-
-"assets/images/poster/background4.jpg"
-
+    "assets/images/poster/background1.jpg",
+    "assets/images/poster/background2.jpg",
+    "assets/images/poster/background3.jpg",
+    "assets/images/poster/background4.jpg"
 ];
 
-
 let index=0;
-
 let showingFirst=true;
 
-
-
 const bg1=document.querySelector(".bg1");
-
 const bg2=document.querySelector(".bg2");
 
-
-
 bg1.style.backgroundImage=
-
-`url('${images[0]}')`;
-
+    `url('${images[0]}')`;
 
 bg1.classList.add("active");
 
-
-
-
 setInterval(()=>{
 
+    const nextIndex=(index+1)%images.length;
 
-const nextIndex=(index+1)%images.length;
+    const nextBg=showingFirst?bg2:bg1;
+    const currentBg=showingFirst?bg1:bg2;
 
+    nextBg.style.backgroundImage=
+        `url('${images[nextIndex]}')`;
 
-const nextBg=showingFirst?bg2:bg1;
+    nextBg.classList.add("active");
+    currentBg.classList.remove("active");
 
-const currentBg=showingFirst?bg1:bg2;
-
-
-
-nextBg.style.backgroundImage=
-
-`url('${images[nextIndex]}')`;
-
-
-
-nextBg.classList.add("active");
-
-currentBg.classList.remove("active");
-
-
-
-showingFirst=!showingFirst;
-
-index=nextIndex;
-
+    showingFirst=!showingFirst;
+    index=nextIndex;
 
 },80000);
 
-
-
-
-
-
-
-
-
 /* VIEWER */
 
-
 const lightbox=document.getElementById("lightbox");
-
 const lightImage=document.getElementById("lightbox-image");
 
-
 let scale=1;
-
 let posX=0;
-
 let posY=0;
-
 let dragging=false;
-
 let startX;
-
 let startY;
-
-
-
-
-
 
 function openPoster(card){
 
+    const img=card.querySelector("img");
 
-const img=card.querySelector("img");
+    lightImage.src=img.dataset.large;
 
+    scale=1;
+    posX=0;
+    posY=0;
 
-lightImage.src=img.dataset.large;
+    updateTransform();
 
-
-
-scale=1;
-
-posX=0;
-
-posY=0;
-
-
-
-updateTransform();
-
-
-
-lightbox.classList.add("active");
-
+    lightbox.classList.add("active");
 
 }
-
-
-
-
 
 function closePoster(){
 
-
-lightbox.classList.remove("active");
-
+    lightbox.classList.remove("active");
 
 }
-
-
-
-
 
 lightImage.addEventListener(
+    "wheel",
+    function(e){
 
-"wheel",
+        e.preventDefault();
 
-function(e){
+        if(e.deltaY<0){
+            scale+=0.15;
+        }
+        else{
+            scale-=0.15;
+        }
 
+        scale=Math.min(Math.max(scale,.7),5);
 
-e.preventDefault();
+        updateTransform();
 
-
-
-if(e.deltaY<0){
-
-scale+=0.15;
-
-}
-
-else{
-
-scale-=0.15;
-
-}
-
-
-
-scale=Math.min(Math.max(scale,.7),5);
-
-
-updateTransform();
-
-
-});
-
-
-
-
-
-
-
-
-lightImage.addEventListener(
-
-"mousedown",
-
-function(e){
-
-
-dragging=true;
-
-
-startX=e.clientX-posX;
-
-startY=e.clientY-posY;
-
-
-});
-
-
-
-
-
-
-
-window.addEventListener(
-
-"mouseup",
-
-()=>dragging=false
-
+    }
 );
 
+lightImage.addEventListener(
+    "mousedown",
+    function(e){
 
+        dragging=true;
 
+        startX=e.clientX-posX;
+        startY=e.clientY-posY;
 
-
+    }
+);
 
 window.addEventListener(
+    "mouseup",
+    ()=>dragging=false
+);
 
-"mousemove",
+window.addEventListener(
+    "mousemove",
+    function(e){
 
-function(e){
+        if(!dragging)return;
 
+        posX=e.clientX-startX;
+        posY=e.clientY-startY;
 
-if(!dragging)return;
+        updateTransform();
 
-
-
-posX=e.clientX-startX;
-
-posY=e.clientY-startY;
-
-
-updateTransform();
-
-
-});
-
-
-
-
-
-
+    }
+);
 
 function updateTransform(){
 
-
-lightImage.style.transform=
-
-`
-translate(${posX}px,${posY}px)
-scale(${scale})
-`;
+    lightImage.style.transform=
+        `translate(${posX}px,${posY}px) scale(${scale})`;
 
 }
 
-
-
 </script>
-
-
 
 </body>
 
